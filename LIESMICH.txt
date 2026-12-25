@@ -1,0 +1,5 @@
+Before going live
+1. build.py: set IG, FB, then run "python3 build.py". Test a WhatsApp and an SMS booking; check the Uber Eats link.
+2. Confirm: phone, hours, coffee ceremony policy, dishes, vegan preparation, tram stop.
+3. Add photos to img/: hero.jpg, zeremonie.jpg, g1-g9.jpg, insta1-6.jpg (about 1600px wide or less).
+4. Upload everything to a host with HTTPS.
